@@ -1,0 +1,23 @@
+{
+  "name": "wolfpc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass scss:assets/css -w"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NgocKhuyen/khuyenpc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NgocKhuyen/khuyenpc/issues"
+  },
+  "homepage": "https://github.com/NgocKhuyen/khuyenpc#readme"
+}
